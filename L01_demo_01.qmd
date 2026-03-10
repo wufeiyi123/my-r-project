@@ -1,7 +1,7 @@
 ---
 title: "L01 DEMO"
 subtitle: "seaborn 绘图"
-author: "曾永艺"
+author: "吴菲艺"
 date: 2026-03-02
 format: html
 lang: zh
